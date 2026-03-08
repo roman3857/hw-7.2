@@ -48,3 +48,4 @@ for (let i = 0; i < numbers3.length; i++) {
     console.log(numbers3[i]);
   }
 }
+
